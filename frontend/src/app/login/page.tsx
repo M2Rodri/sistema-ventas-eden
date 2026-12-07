@@ -25,9 +25,9 @@ export default function LoginPage() {
     if (typeof window !== "undefined") {
       const motivo = sessionStorage.getItem("motivoSalida");
       if (motivo === "sesion-expirada") {
-        setAvisoSalida("Tu sesión venció. Iniciá sesión de nuevo.");
+        setAvisoSalida("Tu sesión venció. Inicia sesión de nuevo.");
       } else if (motivo === "inactividad") {
-        setAvisoSalida("Cerramos tu sesión por inactividad. Iniciá sesión de nuevo.");
+        setAvisoSalida("Cerramos tu sesión por inactividad. Inicia sesión de nuevo.");
       }
       if (motivo) sessionStorage.removeItem("motivoSalida");
     }
@@ -138,7 +138,7 @@ export default function LoginPage() {
           <div className="flex flex-col space-y-2 text-center">
             {mounted && showRecoverModal && (
               <p className="text-sm text-gray-600 bg-gray-50 border border-gray-200 rounded-lg p-3">
-                Contactá a la persona encargada del sistema para recuperar tu acceso.
+                Contacta a la persona encargada del sistema para recuperar tu acceso.
               </p>
             )}
             {mounted && !showRecoverModal && (

@@ -26,7 +26,7 @@ export function errorDeComprobante(archivo: File): string | null {
     return `Ese archivo no se puede usar como comprobante. Solo se aceptan archivos ${TEXTO_FORMATOS_COMPROBANTE}.`;
   }
   if (archivo.size > MAXIMO_COMPROBANTE_MB * 1024 * 1024) {
-    return `El archivo pesa más de ${MAXIMO_COMPROBANTE_MB} MB. Elegí uno más liviano.`;
+    return `El archivo pesa más de ${MAXIMO_COMPROBANTE_MB} MB. Elige uno más liviano.`;
   }
   return null;
 }
@@ -65,7 +65,7 @@ export function imagenDeEventoPegar(evento: ClipboardEvent): File | null {
  */
 export async function imagenDelPortapapeles(): Promise<File | null> {
   if (!navigator.clipboard?.read) {
-    throw new Error('Este navegador no permite pegar con el botón. Probá con Ctrl+V.');
+    throw new Error('Este navegador no permite pegar con el botón. Prueba con Ctrl+V.');
   }
   const elementos = await navigator.clipboard.read();
   for (const elemento of elementos) {

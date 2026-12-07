@@ -1090,7 +1090,7 @@ function InventarioContent() {
             `¿Marcar como atendida la alerta de ${alertaAAtender.nombreProducto}?\n\n` +
             `Tiene ${alertaAAtender.cantidadActual} unidades (mínimo ${alertaAAtender.cantidadMinima}). ` +
             `No se te va a volver a avisar de este producto hasta que se reponga y vuelva a bajar. ` +
-            `No tenés que comprar nada.`
+            `No tienes que comprar nada.`
           }
           confirmLabel="Sí, marcar como atendida"
           onConfirm={() => handleAtenderAlerta(alertaAAtender)}

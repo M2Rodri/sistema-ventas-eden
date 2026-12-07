@@ -27,7 +27,7 @@ class AuthRepository {
   /// La app móvil es solo para administradores; el Empleado usa la web.
   static const rolPermitido = 'ADMIN';
   static const mensajeSoloAdmin =
-      'La app móvil es solo para administradores. Usá la versión web.';
+      'La app móvil es solo para administradores. Usa la versión web.';
 
   /// Sin candado, la sesión de la app no pasa de este tiempo desde que se inició.
   static const topeSinCandado = Duration(hours: 4);

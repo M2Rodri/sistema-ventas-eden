@@ -177,7 +177,7 @@ export default function HistorialComprasModal({
                 <Receipt size={40} className="mx-auto text-gray-400 mb-2" />
                 <p className="text-gray-600 font-medium">Este cliente todavía no tiene compras</p>
                 <p className="text-sm text-gray-500 mt-1">
-                  Las ventas que se le registren van a aparecer acá.
+                  Las ventas que se le registren van a aparecer aquí.
                 </p>
               </div>
             ) : (

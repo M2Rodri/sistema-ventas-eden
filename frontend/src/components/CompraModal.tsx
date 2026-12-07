@@ -181,7 +181,7 @@ export default function CompraModal({
     setError(null);
 
     if (lineas.length === 0) {
-      setError('Agregá al menos un producto: una compra sin productos no carga stock');
+      setError('Agrega al menos un producto: una compra sin productos no carga stock');
       return;
     }
     if (lineas.some((l) => l.cantidad < 1)) {
@@ -189,7 +189,7 @@ export default function CompraModal({
       return;
     }
     if (lineas.some((l) => l.precioUnitario <= 0)) {
-      setError('Cargá el costo real de cada producto (no puede quedar en blanco ni en 0)');
+      setError('Carga el costo real de cada producto (no puede quedar en blanco ni en 0)');
       return;
     }
 
@@ -311,7 +311,7 @@ export default function CompraModal({
                 <Package size={32} className="mx-auto text-gray-400 mb-2" />
                 <p className="text-sm text-gray-600">Todavía no agregaste productos</p>
                 <p className="text-xs text-gray-500 mt-1">
-                  Usá el botón de arriba para elegirlos. Al registrar la compra, estas cantidades se suman al inventario.
+                  Usa el botón de arriba para elegirlos. Al registrar la compra, estas cantidades se suman al inventario.
                 </p>
               </div>
             ) : (
@@ -358,7 +358,7 @@ export default function CompraModal({
                             step="0.01"
                             value={linea.precioUnitario === 0 ? '' : linea.precioUnitario}
                             onChange={(e) => actualizarLinea(i, { precioUnitario: Number(e.target.value) || 0 })}
-                            placeholder="Cargá el precio real"
+                            placeholder="Carga el precio real"
                             className="w-full px-2 py-1.5 border border-gray-300 rounded-lg text-sm"
                           />
                         </div>

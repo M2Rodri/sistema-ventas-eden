@@ -500,7 +500,7 @@ export default function RegistrarVentaModal({
           alert(
             "La venta se registró, pero no se pudo subir el comprobante: " +
               (errComprobante.message || "error desconocido") +
-              ". Podés adjuntarlo después desde el detalle de la venta.",
+              ". Puedes adjuntarlo después desde el detalle de la venta.",
           );
         }
       }
@@ -660,7 +660,7 @@ export default function RegistrarVentaModal({
                       c.celular?.includes(busquedaCliente),
                   ).length === 0 && (
                     <p className="text-sm text-gray-400 px-4 py-2">
-                      No encontrado. Registrá abajo como cliente nuevo.
+                      No encontrado. Registra abajo como cliente nuevo.
                     </p>
                   )}
                 </div>
@@ -799,7 +799,7 @@ export default function RegistrarVentaModal({
             {/* Carrito */}
             {carrito.length === 0 ? (
               <p className="text-sm text-gray-400 text-center py-3 border border-dashed rounded-lg">
-                Ningún producto agregado. Buscá arriba para agregar.
+                Ningún producto agregado. Busca arriba para agregar.
               </p>
             ) : (
               <div className="space-y-3">
@@ -1066,7 +1066,7 @@ export default function RegistrarVentaModal({
                   />
                 </label>
                 <p className="text-xs text-gray-500 mt-1">
-                  También podés arrastrar el archivo hasta acá o pegar una imagen con
+                  También puedes arrastrar el archivo hasta aquí o pegar una imagen con
                   Ctrl+V. Se aceptan {TEXTO_FORMATOS_COMPROBANTE}.
                 </p>
                 {comprobanteError && (

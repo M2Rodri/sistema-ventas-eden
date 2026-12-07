@@ -68,7 +68,7 @@ export default function CobrarSaldoModal({
           alert(
             "El cobro se registró, pero no se pudo subir el comprobante: " +
               (errComprobante.message || "error desconocido") +
-              ". Podés adjuntarlo después desde el detalle de la venta.",
+              ". Puedes adjuntarlo después desde el detalle de la venta.",
           );
         }
       }

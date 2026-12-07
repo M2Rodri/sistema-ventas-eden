@@ -104,7 +104,7 @@ public class SecurityConfig {
                                         "No autenticado o sesión inválida"))
                         .accessDeniedHandler((request, response, accessDeniedException) ->
                                 RespuestaError.escribir(response, HttpStatus.FORBIDDEN, "SIN_PERMISO",
-                                        "No tenés permiso para esta acción"))
+                                        "No tienes permiso para esta acción"))
                 )
                 .authenticationProvider(authenticationProvider())
                 .addFilterBefore(jwtAuthFilter, UsernamePasswordAuthenticationFilter.class);

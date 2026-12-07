@@ -213,7 +213,7 @@ export default function DashboardPage() {
             <Package size={40} className="mx-auto text-gray-300 mb-3" />
             <p className="text-gray-600 font-medium">Todavía no hay ventas registradas</p>
             <p className="text-sm text-gray-500 mt-1">
-              Cuando registres ventas, acá vas a ver qué productos se venden más.
+              Cuando registres ventas, aquí vas a ver qué productos se venden más.
             </p>
           </div>
         ) : (

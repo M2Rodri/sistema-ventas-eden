@@ -197,7 +197,7 @@ export default function ReportePersonalizadoModal({ reciente, onClose, onGenerad
 
   const verReporte = () => {
     if (config.fechas && (!fechaInicio || !fechaFin)) {
-      setError('Elegí el rango de fechas.');
+      setError('Elige el rango de fechas.');
       return;
     }
     if (config.fechas && fechaInicio > fechaFin) {
@@ -301,7 +301,7 @@ export default function ReportePersonalizadoModal({ reciente, onClose, onGenerad
               value={criterios.cliente ?? ''}
               onChange={(valor) => poner(c, valor)}
               sugerencias={nombresClientes.map((n) => ({ valor: n }))}
-              placeholder="Escribí el nombre…"
+              placeholder="Escribe el nombre…"
             />
           );
         }
@@ -360,7 +360,7 @@ export default function ReportePersonalizadoModal({ reciente, onClose, onGenerad
               )}
 
               <div>
-                <label className="block text-sm font-medium text-gray-700 mb-1">¿Qué querés consultar?</label>
+                <label className="block text-sm font-medium text-gray-700 mb-1">¿Qué quieres consultar?</label>
                 <select className={inputClase} value={tipo} onChange={(e) => cambiarTipo(e.target.value as TipoReporte)}>
                   {TIPOS_PERSONALIZABLES.map((t) => (
                     <option key={t.id} value={t.id}>{t.titulo}</option>

@@ -100,7 +100,7 @@ export default function MovimientoInventarioModal({ inventario, onClose, onSucce
           {/* Tipo de ajuste */}
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-2">
-              ¿Qué querés hacer? <span className="text-red-500">*</span>
+              ¿Qué quieres hacer? <span className="text-red-500">*</span>
             </label>
             <div className="grid grid-cols-2 gap-3">
               <button
@@ -139,7 +139,7 @@ export default function MovimientoInventarioModal({ inventario, onClose, onSucce
               value={formData.cantidad || ''}
               onChange={(e) => setFormData({ ...formData, cantidad: parseInt(e.target.value) || 0 })}
               className="w-full px-3.5 py-1.5 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500"
-              placeholder="Ingrese la cantidad"
+              placeholder="Ingresa la cantidad"
               required
             />
           </div>

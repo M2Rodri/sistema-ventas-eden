@@ -310,7 +310,7 @@ export default function ProductoModal({
 
     const medidaLeida = leerMedidaEscrita(medida);
     if (tipoTieneDimensiones && !medidaLeida) {
-      setError('Escribí la medida como ancho x largo, por ejemplo 105x190 (el alto es opcional: 105x190x25).');
+      setError('Escribe la medida como ancho x largo, por ejemplo 105x190 (el alto es opcional: 105x190x25).');
       return;
     }
 
@@ -363,7 +363,7 @@ export default function ProductoModal({
       return;
     }
     if (!['image/jpeg', 'image/jpg', 'image/png'].includes(file.type)) {
-      setError('Formato no soportado. Usá una imagen JPG o PNG');
+      setError('Formato no soportado. Usa una imagen JPG o PNG');
       return;
     }
     setError(null);
@@ -513,7 +513,7 @@ export default function ProductoModal({
 
                   {dimensionesSinReconocer && !medida && (
                     <p className="text-xs text-amber-600 mt-2">
-                      Dato anterior sin el formato nuevo: "{dimensionesSinReconocer}". Escribí la medida de nuevo.
+                      Dato anterior sin el formato nuevo: "{dimensionesSinReconocer}". Escribe la medida de nuevo.
                     </p>
                   )}
                 </div>
@@ -556,7 +556,7 @@ export default function ProductoModal({
                     value={formData.materialArmazon || ''}
                     opciones={MATERIALES_ARMAZON}
                     onChange={(valor) => setFormData((prev) => ({ ...prev, materialArmazon: valor }))}
-                    placeholderOtro="Escribí el material"
+                    placeholderOtro="Escribe el material"
                   />
                 </div>
               )}
@@ -712,7 +712,7 @@ export default function ProductoModal({
                   }`}
                 >
                   <Upload size={20} className="text-gray-400" />
-                  <span className="text-sm font-medium text-gray-600">Arrastrá una imagen aquí o hacé clic para adjuntar</span>
+                  <span className="text-sm font-medium text-gray-600">Arrastra una imagen aquí o haz clic para adjuntar</span>
                   <span className="text-xs text-gray-400">JPG o PNG, hasta 5MB</span>
                   <input
                     type="file"
@@ -800,8 +800,8 @@ export default function ProductoModal({
           title={confirmacionImagen === 'cambiar' ? 'Cambiar imagen' : 'Quitar imagen'}
           message={
             confirmacionImagen === 'cambiar'
-              ? 'La imagen actual se va a reemplazar por la que elijas ahora. El cambio recién queda guardado cuando apretés "Guardar Cambios".'
-              : 'La imagen actual se va a quitar. El cambio recién queda guardado cuando apretés "Guardar Cambios".'
+              ? 'La imagen actual se va a reemplazar por la que elijas ahora. El cambio recién queda guardado cuando aprietes "Guardar Cambios".'
+              : 'La imagen actual se va a quitar. El cambio recién queda guardado cuando aprietes "Guardar Cambios".'
           }
           confirmLabel={confirmacionImagen === 'cambiar' ? 'Cambiar' : 'Quitar'}
           onConfirm={() => {

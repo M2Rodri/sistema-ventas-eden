@@ -65,7 +65,7 @@ class _LoginScreenState extends State<LoginScreen> {
       // Cualquier error ajeno a la API queda en el log en vez de perderse.
       debugPrint('Error inesperado en login: $error\n$stackTrace');
       setState(
-        () => _errorMensaje = 'Ocurrió un error inesperado. Probá de nuevo.',
+        () => _errorMensaje = 'Ocurrió un error inesperado. Prueba de nuevo.',
       );
     } finally {
       if (mounted) setState(() => _cargando = false);
@@ -105,7 +105,7 @@ class _LoginScreenState extends State<LoginScreen> {
                             ),
                             const SizedBox(height: 4),
                             Text(
-                              'Ingresá con tu usuario y contraseña',
+                              'Ingresa con tu usuario y contraseña',
                               style: TextStyle(
                                 color: AppColors.textoSecundario,
                               ),
@@ -125,7 +125,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               ),
                               validator: (valor) {
                                 final texto = valor?.trim() ?? '';
-                                if (texto.isEmpty) return 'Ingresá tu usuario';
+                                if (texto.isEmpty) return 'Ingresa tu usuario';
                                 return null;
                               },
                             ),
@@ -155,7 +155,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               ),
                               validator: (valor) {
                                 if (valor == null || valor.isEmpty) {
-                                  return 'Ingresá tu contraseña';
+                                  return 'Ingresa tu contraseña';
                                 }
                                 return null;
                               },

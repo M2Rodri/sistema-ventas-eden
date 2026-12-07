@@ -56,7 +56,7 @@ public class GlobalExceptionHandler extends ResponseEntityExceptionHandler {
     @ExceptionHandler(AccessDeniedException.class)
     public ResponseEntity<RespuestaError> handleSinPermiso(AccessDeniedException ex) {
         return ResponseEntity.status(HttpStatus.FORBIDDEN)
-                .body(RespuestaError.de("SIN_PERMISO", "No tenés permiso para esta acción"));
+                .body(RespuestaError.de("SIN_PERMISO", "No tienes permiso para esta acción"));
     }
 
     @ExceptionHandler(AuthenticationException.class)
@@ -83,7 +83,7 @@ public class GlobalExceptionHandler extends ResponseEntityExceptionHandler {
     public ResponseEntity<RespuestaError> handleInterno(Exception ex) {
         log.error("Error interno no controlado", ex);
         return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR)
-                .body(RespuestaError.de("ERROR_INTERNO", "Ocurrió un error inesperado. Intentá de nuevo en un momento."));
+                .body(RespuestaError.de("ERROR_INTERNO", "Ocurrió un error inesperado. Intenta de nuevo en un momento."));
     }
 
     /** Resto de errores de Spring MVC: se conserva su código HTTP y se les da el formato único. */
@@ -108,7 +108,7 @@ public class GlobalExceptionHandler extends ResponseEntityExceptionHandler {
         } else {
             log.error("Error interno de Spring MVC", ex);
             codigo = "ERROR_INTERNO";
-            mensaje = "Ocurrió un error inesperado. Intentá de nuevo en un momento.";
+            mensaje = "Ocurrió un error inesperado. Intenta de nuevo en un momento.";
             estado = HttpStatus.INTERNAL_SERVER_ERROR;
         }
         return ResponseEntity.status(estado != null ? estado : HttpStatus.BAD_REQUEST)

@@ -26,7 +26,7 @@ export default function AvisoCargaParcial({ fallos, onReintentar }: AvisoCargaPa
           La pantalla se cargó de forma incompleta
         </p>
         <p className="mt-1 text-sm text-yellow-800">
-          No se pudo cargar {lista}. Lo demás que ves acá sí está actualizado.
+          No se pudo cargar {lista}. Lo demás que ves aquí sí está actualizado.
         </p>
       </div>
       <button

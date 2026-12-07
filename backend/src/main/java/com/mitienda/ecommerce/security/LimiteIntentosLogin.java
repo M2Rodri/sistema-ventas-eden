@@ -51,7 +51,7 @@ public class LimiteIntentosLogin {
                 if (ahora.isBefore(estado.bloqueadoHasta)) {
                     long minutos = Math.max(1, (Duration.between(ahora, estado.bloqueadoHasta).toSeconds() + 59) / 60);
                     throw new DemasiadosIntentosException("DEMASIADOS_INTENTOS",
-                            "Demasiados intentos fallidos. Intentá de nuevo en " + minutos
+                            "Demasiados intentos fallidos. Intenta de nuevo en " + minutos
                                     + (minutos == 1 ? " minuto." : " minutos."));
                 }
                 // El bloqueo terminó: empieza de cero.

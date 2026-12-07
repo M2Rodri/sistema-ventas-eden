@@ -155,7 +155,7 @@ public class InventarioService {
         } else if ("SALIDA".equalsIgnoreCase(request.getTipoMovimiento())) {
             inventario.reducirStock(request.getCantidad());
         } else {
-            throw new PeticionInvalidaException("MOVIMIENTO_INVALIDO", "Tipo de movimiento inválido. Use 'ENTRADA' o 'SALIDA'");
+            throw new PeticionInvalidaException("MOVIMIENTO_INVALIDO", "Tipo de movimiento inválido. Usa 'ENTRADA' o 'SALIDA'");
         }
         Inventario updatedInventario = inventarioRepository.save(inventario);
 

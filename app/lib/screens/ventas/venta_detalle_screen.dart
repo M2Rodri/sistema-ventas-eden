@@ -980,7 +980,7 @@ class _FormularioPagoSheetState extends State<_FormularioPagoSheet> {
   Future<void> _confirmar() async {
     final monto = double.tryParse(_montoCtrl.text.replaceAll(',', '.'));
     if (monto == null || monto <= 0) {
-      setState(() => _error = 'Ingresá un monto válido.');
+      setState(() => _error = 'Ingresa un monto válido.');
       return;
     }
     if (monto > widget.saldoPendiente) {

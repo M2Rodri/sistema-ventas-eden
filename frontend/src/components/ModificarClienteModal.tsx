@@ -82,14 +82,14 @@ export default function ModificarClienteModal({
 
     const telefonoRegex = /^[0-9\s]{7,15}$/;
     if (!telefonoRegex.test(formData.telefono.trim())) {
-      setError('Ingrese un número de teléfono válido (7-15 dígitos)');
+      setError('Ingresa un número de teléfono válido (7-15 dígitos)');
       return false;
     }
 
     if (formData.email && formData.email.trim()) {
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
       if (!emailRegex.test(formData.email.trim())) {
-        setError('Ingrese un correo electrónico válido');
+        setError('Ingresa un correo electrónico válido');
         return false;
       }
     }

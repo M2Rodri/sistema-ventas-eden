@@ -113,8 +113,8 @@ export default function DetalleProductoModal({ inventario, onClose }: DetallePro
             {inventario.bajoStockMinimo && (
               <p className="mt-3 text-sm text-red-700 bg-red-50 border border-red-200 rounded-lg px-3 py-2">
                 {inventario.cantidadDisponible === 0
-                  ? 'Ya no te queda nada de esto. Agregá stock para que vuelva a aparecer.'
-                  : 'Ya casi no te quedan. Agregá más para que se quite el aviso.'}
+                  ? 'Ya no te queda nada de esto. Agrega stock para que vuelva a aparecer.'
+                  : 'Ya casi no te quedan. Agrega más para que se quite el aviso.'}
               </p>
             )}
           </div>

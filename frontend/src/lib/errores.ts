@@ -39,7 +39,7 @@ export function mensajeError(
   fallback = 'Ocurrió un error inesperado.'
 ): string {
   if (error instanceof TypeError) {
-    return 'No se pudo conectar con el servidor. Verifique tu conexión e intentá de nuevo.';
+    return 'No se pudo conectar con el servidor. Verifica tu conexión e intenta de nuevo.';
   }
   if (error instanceof Error && error.message) {
     return error.message;

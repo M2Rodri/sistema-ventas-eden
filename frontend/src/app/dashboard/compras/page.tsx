@@ -150,7 +150,7 @@ function ComprasContent() {
         <div>
           <h1 className="text-3xl font-bold text-gray-900">Compras a proveedores</h1>
           <p className="text-gray-600 mt-1">
-            Registrá las compras ya realizadas: lo que compraste entra al inventario al guardarla.
+            Registra las compras ya realizadas: lo que compraste entra al inventario al guardarla.
           </p>
         </div>
 
@@ -226,7 +226,7 @@ function ComprasContent() {
             </p>
             {compras.length === 0 && (
               <p className="text-sm text-gray-500 mt-1">
-                Registrá una compra para dejar constancia de los productos que ingresan y de su costo real.
+                Registra una compra para dejar constancia de los productos que ingresan y de su costo real.
               </p>
             )}
           </div>

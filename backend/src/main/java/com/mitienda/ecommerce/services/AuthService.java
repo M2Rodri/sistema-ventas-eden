@@ -21,7 +21,7 @@ import org.springframework.transaction.annotation.Transactional;
 // Lectura en transacción: con open-in-view=false no hay sesión de Hibernate fuera de ella.
 @Transactional(readOnly = true)
 public class AuthService {
-    static final String MENSAJE_APP_SOLO_ADMIN = "La app móvil es solo para administradores. Usá la versión web.";
+    static final String MENSAJE_APP_SOLO_ADMIN = "La app móvil es solo para administradores. Usa la versión web.";
 
     private final UsuarioRepository usuarioRepository;
 

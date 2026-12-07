@@ -126,7 +126,7 @@ export default function HistorialProductoModal({ inventario, onClose }: Historia
                   : 'Ningún movimiento de ese tipo'}
               </p>
               <p className="text-sm text-gray-500 mt-1">
-                Las compras recibidas y las ventas quedan registradas acá.
+                Las compras recibidas y las ventas quedan registradas aquí.
               </p>
             </div>
           ) : (

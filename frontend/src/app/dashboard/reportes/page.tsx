@@ -95,7 +95,7 @@ export default function ReportesPage() {
       <div className="flex flex-wrap items-start justify-between gap-4 mb-6">
         <div>
           <h1 className="text-2xl font-bold text-gray-900">Reportes del negocio</h1>
-          <p className="text-gray-600 mt-1">Los reportes más usados, o armá el que necesitás</p>
+          <p className="text-gray-600 mt-1">Los reportes más usados, o arma el que necesitas</p>
         </div>
         <button
           onClick={() => setGeneradorAbierto(true)}
@@ -127,7 +127,7 @@ export default function ReportesPage() {
           <div className="bg-white border border-dashed border-gray-300 rounded-lg p-8 text-center">
             <p className="text-gray-600 font-medium">Todavía no generaste reportes</p>
             <p className="text-sm text-gray-500 mt-1">
-              Los que armes con «Generar reporte» quedan acá para abrirlos de nuevo.
+              Los que armes con «Generar reporte» quedan aquí para abrirlos de nuevo.
             </p>
           </div>
         ) : (

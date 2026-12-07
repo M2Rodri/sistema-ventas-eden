@@ -23,7 +23,7 @@ export default function ConfigurarStockMinimoModal({ inventario, onClose, onSucc
     e.preventDefault();
 
     if (Number.isNaN(stockMinimo) || stockMinimo < 0) {
-      setError('Ingrese un número válido (0 o más)');
+      setError('Ingresa un número válido (0 o más)');
       return;
     }
 
@@ -94,7 +94,7 @@ export default function ConfigurarStockMinimoModal({ inventario, onClose, onSucc
                 setError(null);
               }}
               className="w-full px-4 py-2 text-base border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary-500"
-              placeholder="Ingrese el stock mínimo"
+              placeholder="Ingresa el stock mínimo"
               required
             />
           </div>

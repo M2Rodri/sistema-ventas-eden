@@ -37,7 +37,7 @@ export default function ReporteParametrosModal({
 
   const handleVistaPrevia = () => {
     if (configuracion.requiereFechas && (!fechaInicio || !fechaFin)) {
-      setErrorParametros('Seleccioná el rango de fechas para generar el reporte.');
+      setErrorParametros('Selecciona el rango de fechas para generar el reporte.');
       return;
     }
     setErrorParametros(null);

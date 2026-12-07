@@ -79,12 +79,12 @@ export default function DetalleVentaModal({
     try {
       const imagen = await imagenDelPortapapeles();
       if (!imagen) {
-        setUploadError('No hay una imagen copiada. Copiá la captura o la imagen del comprobante y volvé a intentar.');
+        setUploadError('No hay una imagen copiada. Copia la captura o la imagen del comprobante y vuelve a intentar.');
         return;
       }
       await handleAdjuntarComprobante(idPago, imagen);
     } catch (err: any) {
-      setUploadError(err?.message || 'No se pudo pegar la imagen. Probá con "Adjuntar comprobante".');
+      setUploadError(err?.message || 'No se pudo pegar la imagen. Prueba con "Adjuntar comprobante".');
     }
   };
 
@@ -694,7 +694,7 @@ export default function DetalleVentaModal({
                           <ImageIcon size={14} /> Ver comprobante
                         </a>
                       ) : (
-                        <p className="text-xs text-gray-400">Sin comprobante adjunto<span className="hidden sm:inline"> (podés arrastrar el archivo acá)</span></p>
+                        <p className="text-xs text-gray-400">Sin comprobante adjunto<span className="hidden sm:inline"> (puedes arrastrar el archivo aquí)</span></p>
                       )}
 
                       <button

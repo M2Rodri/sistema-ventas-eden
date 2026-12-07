@@ -354,7 +354,7 @@ class ApiClient {
     }
     if (respuesta.statusCode >= 500) {
       throw const ApiException(
-        'El servidor tuvo un problema. Intentá de nuevo en un momento.',
+        'El servidor tuvo un problema. Intenta de nuevo en un momento.',
         ApiErrorTipo.servidor,
       );
     }
