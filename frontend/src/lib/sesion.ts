@@ -1,5 +1,7 @@
 /** Sesión de la web. */
 
+import { mensajeDeCuerpo } from '@/lib/errores';
+
 export interface DatosUsuario {
   id: number;
   nombre: string;
@@ -18,7 +20,7 @@ export async function iniciarSesion(usuario: string, password: string): Promise<
 
   if (!res.ok) {
     const errorBody = await res.json().catch(() => null);
-    const mensaje = errorBody?.error || errorBody?.mensaje || 'Error al iniciar sesión';
+    const mensaje = mensajeDeCuerpo(errorBody, errorBody?.mensaje || 'Error al iniciar sesión');
     throw new Error(mensaje);
   }
 
